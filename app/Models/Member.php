@@ -1,0 +1,152 @@
+<?php
+
+namespace App\Models;
+
+use App\User;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Member extends Model
+{
+    use HasFactory;
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | FUNCTIONS
+    |--------------------------------------------------------------------------
+    */
+    public static function writeDate($date, $type="long") {
+        if(!$date) return null;
+        #setlocale(LC_ALL, 'fr_FR');
+        $d = new \DateTime($date);
+        $imois = $d->format('n');
+        $ijour = $d->format('w');
+        $annee = $d->format('Y');
+        $jour = $d->format('j');
+        $JOURS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+        $MOIS = ['', 'janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+        if($type == "short")
+            return $jour . ' '.substr($MOIS[$imois], 0, 3). ' ' . $annee;
+        else
+            return ucfirst($JOURS[$ijour]). ' ' . $jour . ' '.$MOIS[$imois]. ' ' . $annee;
+        #return strftime('%A %e %B %Y', strtotime($date));
+    }
+
+    public static function b_writeDate($date, $type="long") {
+        if(!$date) return null;
+        $d = explode('-', $date);
+        $m = array('', 'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre');
+        $j = array('', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche');
+
+        $timestamp = mktime(0, 0, 0, $d[1], $d[2], $d[0]); //Donne le timestamp correspondant à cette date
+        $res = $d[2].' '.$m[intval($d[1])].' '.$d[0];
+        if($type=="long") $res = $j[intval(date('N', $timestamp))].' '.$res;
+        return $res;
+    }
+
+    public function date_naissance($type="long") {
+        return $this->writeDate($this->birth_date, $type);
+    }
+
+    public function date_deces($type="long") {
+        return $this->writeDate($this->death_date, $type);
+    }
+
+
+    public function label() {
+        return ucwords($this->firstname, '(- ').' '.ucwords($this->lastname, '- ');
+    }
+
+    /*
+    |--------------------------------------------------------------------------
+    | RELATIONS
+    |--------------------------------------------------------------------------
+    */
+    public function branch()
+    {
+        return $this->belongsTo(Branch::class);
+    }
+
+    public function user()
+    {
+        return $this->hasOne(User::class);
+    }
+
+    public function parents()
+    {
+        // Get mother and father of current member through Parente table
+        return $this->hasManyThrough(
+            Member::class,
+            Childship::class,
+            'child_id',
+            'id',
+            'id',
+            'parent_id'
+        );
+    }
+
+    public function father()
+    {
+        // Get father of current member through Childship table
+        return $this->hasOneThrough(
+            Member::class,
+            Childship::class,
+            'child_id',
+            'id',
+            'id',
+            'parent_id'
+
+        )->whereSex(false);
+    }
+
+    public function mother()
+    {
+        // Get mother of current member through Parente table
+        return $this->hasOneThrough(
+            Member::class,
+            Childship::class,
+            'child_id',
+            'id',
+            'id',
+            'parent_id'
+
+        )->whereSex(true);
+    }
+
+    public function childs()
+    {
+        // Get children of current member through Parente table
+        return $this->hasManyThrough(
+            Member::class,
+            Childship::class,
+            'parent_id',
+            'id',
+            'id',
+            'child_id'
+        )->orderBy('birth_date');
+    }
+
+
+    public function partner()
+    {
+        if($this->sex)
+            return $this->hasOneThrough(
+                Member::class,
+                Couple::class,
+                'woman_id',
+                'id',
+                'id',
+                'man_id'
+            );
+        return $this->hasOneThrough(
+            Member::class,
+            Couple::class,
+            'man_id',
+            'id',
+            'id',
+            'woman_id'
+        );
+    }
+
+}

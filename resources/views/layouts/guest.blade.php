@@ -17,6 +17,11 @@
             <link rel="stylesheet" href="/css/app.css" />
             <script type="module" src="/js/app.js"></script>
         @endif
+        @if(request()->routeIs('welcome'))
+            <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css"/>
+            <!--Replace with your tailwind.css once created-->
+            <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700" rel="stylesheet" />
+        @endif
     </head>
     <body>
         <div class="font-sans text-gray-900 antialiased">

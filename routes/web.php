@@ -13,12 +13,20 @@ use App\Http\Controllers\MembersController;
 |
 */
 
+Route::get('test', function() {
+    $f = Faker\Factory::create();
+    $n = [];
+    for($ii = 0; $ii < 25; $ii++) {
+        $name = $f->unique()->firstname;
+        echo $name."<br>";
+    }
+});
+
 Route::get('/', function () {
     return view('welcome');
 });
 
 
-Route::resource('members', MembersController::class)->middleware('auth');
 
 
 Route::middleware([
@@ -29,16 +37,20 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+    Route::resource('members', MembersController::class);
 });
 
 
 // Disable some JetStream routes
-Route::get('/register', function() {
-    return redirect('/login');
-});
-Route::post('/register', function() {
-    return redirect('/login');
-});
+//Route::get('/register', function() {
+//    return redirect('/login');
+//});
+//Route::post('/register', function() {
+//    return redirect('/login');
+//});
+
+
+
 //Route::get('/user/profile', function() {
 //    return redirect('/dashboard');
 //});

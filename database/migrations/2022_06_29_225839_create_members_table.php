@@ -24,7 +24,7 @@ return new class extends Migration
             $table->date('death_date')->nullable();
             $table->string('picture')->nullable();
             $table->string('phone')->nullable();
-            $table->string('mail')->nullable();
+            $table->string('email')->nullable();
             $table->string('work')->nullable();
             $table->string('address')->nullable();
             $table->unsignedInteger('branch_id');

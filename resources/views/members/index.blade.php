@@ -1,14 +1,21 @@
-@extends('layouts.main')
+{{--@extends('layouts.main')--}}
 
-@section('title', 'Liste des membres')
+{{--@section('title', 'Liste des membres')--}}
 
-@section('header')
-    <h2>Tableau des membres</h2>
-    <p>Tous les membres de la famille!</p>
-@endsection
+{{--@section('header')--}}
+{{--    <h2>Tableau des membres</h2>--}}
+{{--    <p>Tous les membres de la famille!</p>--}}
+{{--@endsection--}}
 
 
-@section('content')
+{{--@section('content')--}}
+<x-app-layout>
+{{--    <x-slot name="header">--}}
+{{--        <h2 class="font-semibold text-xl text-gray-800 leading-tight">--}}
+{{--            {{ __('Membres') }}--}}
+{{--        </h2>--}}
+{{--    </x-slot>--}}
+
     <section>
         <h4>Sélecteur de branche </h4>
         <small>Cliquez pour sélectionner les membres d'une branche</small>
@@ -19,8 +26,8 @@
             </a>
             @foreach(\App\Models\Branch::all() as $b)
                 <a
-                   href="/members?branch={{ $b->label }}"
-                   style="background-color: {{ $b->color }}">
+                    href="/members?branch={{ $b->label }}"
+                    style="background-color: {{ $b->color }}">
                     Branche {{ ucwords($b->label, '- ') }}
                 </a>
             @endforeach
@@ -72,13 +79,13 @@
                             {{ $m->sex ? 'F' : 'M' }}
                         </td>
                         <td>
-                            {{ $m->firstname }}
+                            {{ $m->lastname }}
                         </td>
                         <td>
                             {{ $m->sex ? $m->maiden_name : '' }}
                         </td>
                         <td>
-                            {{ $m->lastname }}
+                            {{ $m->firstname }}
                         </td>
                         <td>
                             {{ $m->writeDate($m->birth_date, 'short') }}
@@ -87,7 +94,7 @@
                             {{ $m->writeDate($m->death_date, 'short') }}
                         </td>
                         <td>
-                            <a href="mailto:{{ $m->mail }}">{{ $m->mail }}</a>
+                            <a href="mailto:{{ $m->email }}">{{ $m->email }}</a>
                         </td>
                         <td>
                             {{ $m->address }}
@@ -96,11 +103,12 @@
                             {{ $m->work }}
                         </td>
                         <td>
-                            <a class="btn" href="/members/{{ $m->id }}/"><i style="color: #116066" >o</i></a>
+                            <a class="btn" href="/members/{{ $m->id }}/"><i style="color: #116066">o</i></a>
                         </td>
                     </tr>
                 @endif
             @endforeach
         </table>
     </section>
-@endsection
+</x-app-layout>
+{{--@endsection--}}

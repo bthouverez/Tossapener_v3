@@ -1,0 +1,42 @@
+# https://app.quickdatabasediagrams.com/#/d/R9K2uw
+
+Member
+--
+id int pk
+sex bool
+lastname string
+maiden_name string
+firstname string
+birth_date date
+deceased bool
+death_date date
+picture string
+phone string
+email string FK >- User.email
+work  string
+address string
+branch_id int FK >- Branch.id
+
+User
+--
+id int pk
+name string
+email string
+password string
+
+Childship
+--
+id int pk
+parent_id int FK >- Member.id
+child_id int FK >- Member.id
+
+Couple
+--
+man_id int FK >- Member.id
+woman_id int FK >- Member.id
+
+Branch
+--
+id int pk
+label string
+color string

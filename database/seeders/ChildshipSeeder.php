@@ -818,5 +818,15 @@ class ChildshipSeeder extends Seeder
         $c->child_id = 48;
         $c->save();
 
+        $c = new Childship();
+        $c->parent_id = 55;
+        $c->child_id = 138;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 56;
+        $c->child_id = 138;
+        $c->save();
+
     }
 }

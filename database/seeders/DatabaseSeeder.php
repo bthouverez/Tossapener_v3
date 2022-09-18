@@ -2,8 +2,10 @@
 
 namespace Database\Seeders;
 
+use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -14,12 +16,11 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        // \App\Models\User::factory(10)->create();
-
-        // \App\Models\User::factory()->create([
-        //     'name' => 'Test User',
-        //     'email' => 'test@example.com',
-        // ]);
+        $user = new User();
+        $user->name = "Zab";
+        $user->email = "bastien.thouverez@gmail.com";
+        $user->password = Hash::make(env('DB_PASSWORD'));
+        $user->save();
 
         $this->call([
             BranchSeeder::class,
@@ -27,6 +28,8 @@ class DatabaseSeeder extends Seeder
             CoupleSeeder::class,
             ChildshipSeeder::class,
         ]);
+//
+//        $this->call([DemoSeeder::class]);
 
     }
 }

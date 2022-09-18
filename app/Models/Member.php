@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use App\User;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
@@ -55,7 +55,7 @@ class Member extends Model
 
 
     public function label() {
-        return ucwords($this->firstname, '(- ').' '.ucwords($this->lastname, '- ');
+        return ucwords($this->firstname, '(- ').' '.strtoupper(ucwords($this->lastname, '- '));
     }
 
     /*
@@ -70,12 +70,12 @@ class Member extends Model
 
     public function user()
     {
-        return $this->hasOne(User::class);
+        return $this->hasOne(User::class, 'email', 'email');
     }
 
     public function parents()
     {
-        // Get mother and father of current member through Parente table
+        // Get mother and father of current member through Childship table
         return $this->hasManyThrough(
             Member::class,
             Childship::class,
@@ -102,7 +102,7 @@ class Member extends Model
 
     public function mother()
     {
-        // Get mother of current member through Parente table
+        // Get mother of current member through Childship table
         return $this->hasOneThrough(
             Member::class,
             Childship::class,
@@ -116,7 +116,7 @@ class Member extends Model
 
     public function childs()
     {
-        // Get children of current member through Parente table
+        // Get children of current member through Childship table
         return $this->hasManyThrough(
             Member::class,
             Childship::class,
@@ -148,5 +148,6 @@ class Member extends Model
             'woman_id'
         );
     }
+
 
 }

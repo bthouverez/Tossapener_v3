@@ -1,130 +1,129 @@
-@extends('layouts.main')
+{{--@extends('layouts.main')--}}
 
-@section('title', $member->label())
+{{--@section('title', $member->label())--}}
 
-@section('content')
-    <div id="">
-        <?php //dd($member); ?>
+{{--@section('content')--}}
+<x-app-layout>
+    <div class="flex justify-center items-center min-h-fit mt-8">
+        <div class="max-w-full">
+            @if($member->parents->count())
+                <div class="flex justify-center text-center">
+                    @if($member->father)
+                        <a href="/members/{{ $member->father->id }}">
+                            <h4 class="card-sm">
+                                {{ $member->father->label() }}
+                            </h4>
+                        </a>
+                    @endif
 
-        @if($member->parents->count())
-            <div id="membre_parents" class="container">
-                @if($member->father)
-                    <a  href="/members/{{ $member->father->id }}"
-                        class="sm_card">
-                        <h4>
-                            {{ $member->father->label() }}
-                        </h4>
-                    </a>
-                @endif
-
-                @if($member->mother)
-                    <a href="/members/{{ $member->mother->id }}"
-                       class="sm_card">
-                        <h4>
-                            {{ $member->mother->label() }}
-                        </h4>
-                    </a>
-                @endif
-            </div>
-        @endif
-
-        <div id="main_membre" class="container">
-            <div id="membre_card" class="card" >
-                {{-- <img class="card-img-top" src="<= $member->getImage() ?>" alt="Card image cap"> --}}
-                <div id="img_container">
-                    <img class="card-img-top" src="{{ asset('storage/members/'.$member->image) }}" alt="Card image cap">
+                    @if($member->mother)
+                        <a href="/members/{{ $member->mother->id }}">
+                            <h4 class="card-sm">
+                                {{ $member->mother->label() }}
+                            </h4>
+                        </a>
+                    @endif
                 </div>
-                <div class="card-body" style="border-top: 7px solid {{ $member->branch->color }};">
+            @endif
+            <div class="flex justify-center items-center flex-wrap">
+                <div class="border border-solid border-black rounded-2xl my-8 mx-4 lg:mx-10 md:w-max sm:w-full ">
+                    <div>
+{{--                        <img class="  max-w-md  sm:max-w-full"--}}
+                        <img class="md:max-w-xl sm:max-w-min rounded-t-2xl"
+                            src="{{ asset('storage/membres/'.$member->picture) }}" alt="Card image cap">
+                    </div>
+                    <div style="border-top: 7px solid {{ $member->branch->color }};" class="p-4">
 
-                    <h4 class="card-title">
-                        {{ ucwords($member->lastname, '-') }} {{ ucwords($member->firstname, '- ') }}
+                        <h4>
+                             {{ ucwords($member->firstname, '- ') }} {{ ucwords($member->lastname, '-') }}
 
-                        @if(isset($member->maiden_name) AND ($member->maiden_name != $member->firstname and $member->sex))
-                            <span style="font-size: 16px">(née {{ ucwords($member->maiden_name, '- ') }})</span>
-                        @endif
-                    </h4>
-
-                    <p>
-                        @if(isset($member->birth_date))
-                            @if($member->sex)
-                                Née
-                            @else
-                                Né
+                            @if(isset($member->maiden_name) AND ($member->maiden_name != $member->lastname and $member->sex))
+                                <span>(née {{ ucwords($member->maiden_name, '- ') }})</span>
                             @endif
-                            le {{ $member->date_naissance() }}
-                            @if(!$member->deceased)
-                                ({{ $age }} ans)
-                            @endif
-                        @endif
-                    </p>
+                        </h4>
 
-                    @if($member->deceased)
                         <p>
-                            @if($member->sex)
-                                Décédée
-                            @else
-                                Décédé
-                            @endif
-
-                            @if(isset($member->death_date))
-                                le {{ $member->date_deces() }}
-                                à {{ $age_deces }} ans
+                            @if(isset($member->birth_date))
+                                @if($member->sex)
+                                    Née
+                                @else
+                                    Né
+                                @endif
+                                le {{ $member->date_naissance() }}
+                                @if(!$member->deceased)
+                                    ({{ $age }} ans)
+                                @endif
                             @endif
                         </p>
-                    @else
-                        <div id="member_details">
-                            <table class="table table-hover table-sm">
-                                @if(isset($member->work))
-                                    <tr>
-                                        <td><i class="fas fa-2x py-2 fa-briefcase"></i></td>
-                                        <td><p class="card-text"> {{ $member->work }}</p> </td>
-                                    </tr>
+
+                        @if($member->deceased)
+                            <p>
+                                @if($member->sex)
+                                    Décédée
+                                @else
+                                    Décédé
                                 @endif
-                                @if(isset($member->address))
-                                    <tr>
-                                        <td><i class="fas fa-2x py-2 fa-map-marker-alt"></i></td>
-                                        <td><p class="card-text"> {{ $member->address }}</p> </td>
-                                    </tr>
+
+                                @if(isset($member->death_date))
+                                    le {{ $member->date_deces() }}
+                                    à {{ $age_deces }} ans
                                 @endif
-                                @if(isset($member->phone))
-                                    <tr>
-                                        <td><i class="fas fa-2x py-2 fa-phone"></i></td>
-                                        <td><p class="card-text"> {{ $member->phone }}</p> </td>
-                                    </tr>
-                                @endif
-                                @if(isset($member->mail))
-                                    <tr>
-                                        <td><i class="fas fa-2x py-2 fa-at"></i></td>
-                                        <td><p class="card-text">{{ $member->mail }}</p> </td>
-                                    </tr>
-                                @endif
-                            </table>
-                        </div>
+                            </p>
+                        @else
+                            <div>
+                                <table>
+                                    @if(isset($member->work))
+                                        <tr>
+                                            <td><i class="fas fa-2x py-2 fa-briefcase"></i></td>
+                                            <td><p> {{ $member->work }}</p></td>
+                                        </tr>
+                                    @endif
+                                    @if(isset($member->address))
+                                        <tr>
+                                            <td><i class="fas fa-2x py-2 fa-map-marker-alt"></i></td>
+                                            <td><p> {{ $member->address }}</p></td>
+                                        </tr>
+                                    @endif
+                                    @if(isset($member->phone))
+                                        <tr>
+                                            <td><i class="fas fa-2x py-2 fa-phone"></i></td>
+                                            <td><p> {{ $member->phone }}</p></td>
+                                        </tr>
+                                    @endif
+                                    @if(isset($member->email))
+                                        <tr>
+                                            <td><i class="fas fa-2x py-2 fa-at"></i></td>
+                                            <td><p>{{ $member->email }}</p></td>
+                                        </tr>
+                                    @endif
+                                </table>
+                            </div>
+                        @endif
+                    </div>
+                </div>
+                <div>
+                    @if($member->partner)
+                        <a href="/members/{{ $member->partner->id }}">
+                            <h4 class="card-sm">
+                                {{ $member->partner->label() }}
+                            </h4>
+                        </a>
                     @endif
                 </div>
             </div>
 
-            @if($member->partner)
-                <a  href="/members/{{ $member->partner->id }}"
-                    class="sm_card">
-                    <h4>
-                        {{ $member->partner->label() }}
-                    </h4>
-                </a>
+            @if($member->childs->count())
+                <div class="flex justify-center text-center flex-wrap">
+                    @foreach($member->childs as $enfant)
+                        <a href="/members/{{ $enfant->id }}">
+                            <h4 class="card-sm">
+                                {{ $enfant->label() }}
+                            </h4>
+                        </a>
+                    @endforeach
+                </div>
             @endif
-
         </div>
-
-        @if($member->childs->count())
-            <div class="container">
-                @foreach($member->childs as $enfant)
-                    <a  href="/members/{{ $enfant->id }}" class="sm_card">
-                        <h4>
-                            {{ $enfant->label() }}
-                        </h4>
-                    </a>
-                @endforeach
-            </div>
-        @endif
     </div>
-@endsection
+</x-app-layout>
+{{--@endsection--}}

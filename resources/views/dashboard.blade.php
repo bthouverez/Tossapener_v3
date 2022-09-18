@@ -124,7 +124,9 @@
 
                                         <div class="ml-4">
                                             <div class="mt-2 text-sm text-gray-500 text-justify">
-                                                Je ne suis que développeur et pas designer, donc globalement le site est moche mais fonctionnel ! Si la famille détient un graphiste ou une personne ayant une fibre artistique un peu plus développée que la mienne (c'est pas compliqué!) et qu'elle souhaite m'aider
+                                                Je ne suis que développeur et pas designer, donc globalement le site est vilain mais fonctionnel !
+                                                Si la famille détient un graphiste ou une personne ayant une fibre artistique un peu plus développée
+                                                que la mienne (c'est pas compliqué...) et qu'elle souhaite m'aider
                                                 à rendre le site un peu plus sexy, je suis preneur !
                                             </div>
                                         </div>

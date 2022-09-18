@@ -17,7 +17,7 @@ class Childship extends Model
         $successeurs = $rene->childs()->get();
         $nextSuccesseurs = new Collection();
         $nbGen = 1;
-        while($successeurs->count() > 1) {
+        while($successeurs->count() >= 1) {
             foreach($successeurs as $successeur) {
                 $nextSuccesseurs = $nextSuccesseurs->merge($successeur->childs()->get());
             }

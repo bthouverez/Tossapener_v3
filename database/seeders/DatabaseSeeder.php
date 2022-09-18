@@ -16,20 +16,22 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        $user = new User();
-        $user->name = "Zab";
-        $user->email = "bastien.thouverez@gmail.com";
-        $user->password = Hash::make(env('DB_PASSWORD'));
-        $user->save();
+        if(env('APP_DEMO')) {
+            $this->call([DemoSeeder::class]);
+        } else {
+            $user = new User();
+            $user->name = "Zab";
+            $user->email = "bastien.thouverez@gmail.com";
+            $user->password = Hash::make(env('DB_PASSWORD'));
+            $user->save();
 
-        $this->call([
-            BranchSeeder::class,
-            MemberSeeder::class,
-            CoupleSeeder::class,
-            ChildshipSeeder::class,
-        ]);
-//
-//        $this->call([DemoSeeder::class]);
+            $this->call([
+                BranchSeeder::class,
+                MemberSeeder::class,
+                CoupleSeeder::class,
+                ChildshipSeeder::class,
+            ]);
 
+        }
     }
 }

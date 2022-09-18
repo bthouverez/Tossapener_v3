@@ -1,14 +1,3 @@
-{{--@extends('layouts.main')--}}
-
-{{--@section('title', 'Liste des membres')--}}
-
-{{--@section('header')--}}
-{{--    <h2>Tableau des membres</h2>--}}
-{{--    <p>Tous les membres de la famille!</p>--}}
-{{--@endsection--}}
-
-
-{{--@section('content')--}}
 <x-app-layout>
 {{--    <x-slot name="header">--}}
 {{--        <h2 class="font-semibold text-xl text-gray-800 leading-tight">--}}
@@ -111,4 +100,3 @@
         </table>
     </section>
 </x-app-layout>
-{{--@endsection--}}

@@ -1,8 +1,3 @@
-{{--@extends('layouts.main')--}}
-
-{{--@section('title', $member->label())--}}
-
-{{--@section('content')--}}
 <x-app-layout>
     <div class="flex justify-center items-center min-h-fit mt-8">
         <div class="max-w-full">
@@ -26,23 +21,24 @@
                 </div>
             @endif
             <div class="flex justify-center items-center flex-wrap">
-                <div class="border border-solid border-black rounded-2xl my-8 mx-4 lg:mx-10 md:w-max sm:w-full ">
-                    <div>
+                <div class="border border-solid border-black rounded-2xl md:my-8 mx-4 lg:mx-10 md:w-max sm:w-full ">
+                    <div style="background-color: #C3C3C3" class="rounded-t-2xl">
 {{--                        <img class="  max-w-md  sm:max-w-full"--}}
-                        <img class="md:max-w-xl sm:max-w-min rounded-t-2xl"
+                        <img class="md:max-w-xl sm:max-w-min rounded-t-2xl m-auto"
                             src="{{ asset('storage/membres/'.$member->picture) }}" alt="Card image cap">
                     </div>
                     <div style="border-top: 7px solid {{ $member->branch->color }};" class="p-4">
 
-                        <h4>
+                        <h4 class="text-xl md:text-3xl font-bold text-center">
                              {{ ucwords($member->firstname, '- ') }} {{ ucwords($member->lastname, '-') }}
-
-                            @if(isset($member->maiden_name) AND ($member->maiden_name != $member->lastname and $member->sex))
-                                <span>(née {{ ucwords($member->maiden_name, '- ') }})</span>
-                            @endif
                         </h4>
+                        <p class="text-center text-lg">
+                            @if(isset($member->maiden_name) AND ($member->maiden_name != $member->lastname and $member->sex))
+                                (née {{ ucwords($member->maiden_name, '- ') }})
+                            @endif
+                        </p>
 
-                        <p>
+                        <p class="text-center md:text-xl pt-2">
                             @if(isset($member->birth_date))
                                 @if($member->sex)
                                     Née
@@ -57,7 +53,7 @@
                         </p>
 
                         @if($member->deceased)
-                            <p>
+                            <p class="text-center md:text-xl">
                                 @if($member->sex)
                                     Décédée
                                 @else
@@ -70,29 +66,29 @@
                                 @endif
                             </p>
                         @else
-                            <div>
+                            <div class="mt-3">
                                 <table>
                                     @if(isset($member->work))
                                         <tr>
-                                            <td><i class="fas fa-2x py-2 fa-briefcase"></i></td>
+                                            <td><i class="fas fa-lg py-2 fa-briefcase px-4"></i></td>
                                             <td><p> {{ $member->work }}</p></td>
                                         </tr>
                                     @endif
                                     @if(isset($member->address))
                                         <tr>
-                                            <td><i class="fas fa-2x py-2 fa-map-marker-alt"></i></td>
+                                            <td><i class="fas fa-lg py-2 fa-map-marker-alt px-4"></i></td>
                                             <td><p> {{ $member->address }}</p></td>
                                         </tr>
                                     @endif
                                     @if(isset($member->phone))
                                         <tr>
-                                            <td><i class="fas fa-2x py-2 fa-phone"></i></td>
+                                            <td><i class="fas fa-lg py-2 fa-phone px-4"></i></td>
                                             <td><p> {{ $member->phone }}</p></td>
                                         </tr>
                                     @endif
                                     @if(isset($member->email))
                                         <tr>
-                                            <td><i class="fas fa-2x py-2 fa-at"></i></td>
+                                            <td><i class="fas fa-lg py-2 fa-at px-4"></i></td>
                                             <td><p>{{ $member->email }}</p></td>
                                         </tr>
                                     @endif
@@ -113,7 +109,7 @@
             </div>
 
             @if($member->childs->count())
-                <div class="flex justify-center text-center flex-wrap">
+                <div class="flex justify-center text-center flex-wrap pt-4 md:pt-0">
                     @foreach($member->childs as $enfant)
                         <a href="/members/{{ $enfant->id }}">
                             <h4 class="card-sm">
@@ -126,4 +122,3 @@
         </div>
     </div>
 </x-app-layout>
-{{--@endsection--}}

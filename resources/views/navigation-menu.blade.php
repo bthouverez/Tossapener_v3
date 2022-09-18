@@ -18,11 +18,6 @@
                     </x-jet-nav-link>
                 </div>
                 <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
-                    <x-jet-nav-link href="/members" :active="request()->is('members*')">
-                        {{ __('Members') }}
-                    </x-jet-nav-link>
-                </div>
-                <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
                     @php($userid = auth()->user()->member->id)
                     <x-jet-nav-link href="/members/{{$userid}}" :active="request()->is('members/'.$userid)">
                         {{ __('My page') }}
@@ -155,9 +150,9 @@
             </x-jet-responsive-nav-link>
         </div>
         <div class="pt-2 pb-3 space-y-1">
-            <x-jet-responsive-nav-link href="/members" :active="request()->is('members')">
-                {{ __('Members') }}
-            </x-jet-responsive-nav-link>
+            <x-jet-responsive-nav-link href="/members/{{$userid}}" :active="request()->is('members/'.$userid)">
+                {{ __('My page') }}
+                </x-jet-responsive-nav-link>
         </div>
 
 

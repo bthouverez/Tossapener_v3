@@ -20,47 +20,68 @@
 {{--                                    </div>--}}
 
                                     <div class="mt-8 text-3xl">
-                                        Bienvenue sur le Tossapener Digital !
+                                        Bienvenue sur
+                                        @if(env('APP_DEMO'))
+                                            la démo du
+                                        @else
+                                            le
+                                        @endif
+                                        Tossapener Digital !
                                     </div>
 
                                     <div class="mt-6 text-gray-500 text-justify">
-                                        <p class="mb-2">
-                                            Pour sa troisième version, le site se dote d'une authentification sécurisée
-                                            afin de le rendre respectueux du RGPD et notamment de l'accessibilité privée
-                                            des données.
-                                            Toutes les données récoltées dans ce site sont utilisées exclusivement pour
-                                            le Tossapener Digital et ne sont ni vendues ni partagées à quiconque. Elles
-                                            ne sont accessibles
-                                            qu'aux seuls membres de la généalogie Passot qui auront créé un compte sur
-                                            ce site. Il ne recueille aucune autre donnée supplémentaire à votre insu et
-                                            n'utilise pas de cookies.
-                                        </p>
-                                        <p class="mb-2">
-                                            Le site n'est pas complet, il manque des liens de parentés, des liens de
-                                            couples et probablement la plupart des derniers bambins arrivés dans la
-                                            famille!
-                                        </p>
-                                        <p class="mb-2">
-                                            Pour toute question, idée, critique, modification ou ajout de membre, vous
-                                            pouvez m'envoyer un mail à l'adresse suivante :
-                                            <p class="m-4 font-bold text-blue-500 text-xl">tossapener@bthouverez.fr</p>
-                                            N'hésitez pas !
-                                        </p>
+                                            @if(env('APP_DEMO'))
+                                            <p class="mb-2">
+                                                Le Tossapener Digital est la version numérique de l'annuaire familial
+                                                créé par mon arrière-grand-père. La version en production du site se
+                                                trouve à l'adresse suivante : <a href="http://tossapener.bthouverez.fr" class="font-bold">http://tossapener.bthouverez.fr</a>
+                                                mais n'est accessible qu'aux seuls membres de la famille.
+                                            </p>
+                                            <p class="mb-2">
+                                                Cette version est une démo du Tossapener Digital où les données ont été
+                                                générées de manière aléatoire.
+                                            </p>
+                                            @else
+                                                <p class="mb-2">
+                                                    Pour sa troisième version, le site se dote d'une authentification sécurisée
+                                                    afin de le rendre respectueux du RGPD et notamment de l'accessibilité privée
+                                                    des données.
+                                                    Toutes les données récoltées dans ce site sont utilisées exclusivement pour
+                                                    le Tossapener Digital et ne sont ni vendues ni partagées à quiconque. Elles
+                                                    ne sont accessibles
+                                                    qu'aux seuls membres de la généalogie {{ ucfirst(\App\Models\Member::find(1)->lastname) }} qui auront créé un compte sur
+                                                    ce site. Il ne recueille aucune autre donnée supplémentaire à votre insu et
+                                                    n'utilise pas de cookies.
+                                                </p>
+                                                <p class="mb-2">
+                                                    Le site n'est pas complet, il manque des liens de parentés, des liens de
+                                                    couples et probablement la plupart des derniers bambins arrivés dans la
+                                                    famille ! Aidez-moi à le complèter !
+                                                </p>
+                                                <p class="mb-2">
+                                                    Pour toute question, idée, critique, modification ou ajout de membre, vous
+                                                    pouvez m'envoyer un mail à l'adresse suivante :
+                                                <p class="m-4 font-bold text-blue-500 text-xl">tossapener@bthouverez.fr</p>
+                                                N'hésitez pas !
+                                                </p>
+                                            @endif
                                     </div>
                                 </div>
 
                                 <div class="bg-gray-200 bg-opacity-25 grid grid-cols-1 md:grid-cols-2">
                                     <div class="p-6">
                                         <div class="flex items-center">
-                                            <div class="ml-10 text-lg text-gray-600 leading-7 font-semibold">Générations de la famille Passot</div>
+                                            <div class="ml-4 text-lg text-gray-600 leading-7 font-semibold">Générations de la famille {{ ucfirst(\App\Models\Member::find(1)->lastname) }}</div>
                                         </div>
 
-                                        <div class="ml-12">
+                                        <div class="ml-4">
                                             <div class="mt-2 text-sm text-gray-500">
                                                 @php($nbGen =  \App\Models\Childship::generationCount())
                                                 <ul>
                                                     <li class="text-8xl">{{ $nbGen }}</li>
-                                                    <li>depuis <a href="/members/1" class="font-bold">René</a> et <a href="/members/2" class="font-bold">Renée</a> Passot jusqu'à leur {{ str_repeat('arrière-', $nbGen-3) }}petits-enfants.</li>
+                                                    @if($nbGen > 3)
+                                                        <li>depuis <a href="/members/1" class="font-bold">{{ \App\Models\Member::find(1)->label() }}</a> et <a href="/members/2" class="font-bold">{{ \App\Models\Member::find(2)->label() }}</a> jusqu'à leur {{ str_repeat('arrière-', $nbGen-3) }}petits-enfants.</li>
+                                                    @endif
                                                 </ul>
                                             </div>
                                         </div>
@@ -84,10 +105,10 @@
 
                                     <div class="p-6 border-t border-gray-200">
                                         <div class="flex items-center">
-                                            <div class="ml-10 text-lg text-gray-600 leading-7 font-semibold">Utilisateurs enregistrés sur le site</div>
+                                            <div class="ml-4 text-lg text-gray-600 leading-7 font-semibold">Utilisateurs enregistrés sur le site</div>
                                         </div>
 
-                                        <div class="ml-12">
+                                        <div class="ml-4">
                                             <div class="mt-2 text-sm text-gray-500">
                                                 <ul>
                                                     <li class="text-8xl">{{ \App\Models\User::count() }}</li>

@@ -16,7 +16,12 @@
         @livewireStyles
 
         <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @if(env('APP_ENV') == 'local')
+            @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @else
+            <link rel="stylesheet" href="/css/app.css" />
+            <script type="module" src="/js/app.js"></script>
+        @endif
     </head>
     <body class="font-sans antialiased">
         <x-jet-banner />

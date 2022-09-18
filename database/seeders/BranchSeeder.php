@@ -19,32 +19,32 @@ class BranchSeeder extends Seeder
         DB::table('branches')->delete();
         $b = new Branch();
         $b->label = 'passot';
-        $b->color = 'white';
+        $b->color = 'lightgrey';
         $b->save();
 
         $b = new Branch();
         $b->label = 'atuyer';
-        $b->color = 'moccasin';
+        $b->color = 'white';
         $b->save();
 
         $b = new Branch();
         $b->label = 'dhers';
-        $b->color = 'lightsalmon';
+        $b->color = 'Crimson';
         $b->save();
 
         $b = new Branch();
         $b->label = 'guigard';
-        $b->color = 'lightgreen';
+        $b->color = 'LimeGreen';
         $b->save();
 
         $b = new Branch();
         $b->label = 'paul-andré';
-        $b->color = '#ffff80';
+        $b->color = 'DodgerBlue';
         $b->save();
 
         $b = new Branch();
         $b->label = 'henri';
-        $b->color = 'lightblue';
+        $b->color = 'Gold';
         $b->save();
     }
 }

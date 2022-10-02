@@ -50,12 +50,18 @@ class MembersController extends Controller
         $m = Member::where('id', $member->id)->first();
         $age = null;
         $age_deces = null;
-        $decede = $m->death_date != null OR  date_create($m->birth_date)->format('%Y') < 1940;
-        if(!$m->decede)
+        $decede = $m->death_date != null OR date_create($m->birth_date)->format('%Y') < 1940;
+        if(!$m->decede){
             $age = date_diff(date_create($m->birth_date), date_create(date('Y-m-d')))->format('%y');
+            if($age < 2)
+                $age = (12*$age+date_diff(date_create($m->birth_date), date_create(date('Y-m-d')))->format('%m')).' mois';
+            else
+                $age.=' ans';
+        }
 
-        if(isset($m->death_date))
-            $age_deces = date_diff(date_create($m->birth_date), date_create($m->death_date))->format('%y');
+        if(isset($m->death_date)) {
+            $age_deces = date_diff(date_create($m->birth_date), date_create($m->death_date))->format('%y').' ans';
+        }
 
 
 //$parents = DB::table('membres')->join('parentes', 'membres.id', '=', 'parentes.enfant')->where('membres.id', $membre->id)->get();

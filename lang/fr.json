@@ -196,5 +196,11 @@
     "You may not delete your personal team.": "Vous ne pouvez pas supprimer votre équipe personnelle.",
     "You may not leave a team that you created.": "Vous ne pouvez pas quitter une équipe que vous avez créée.",
     "Your email address is unverified.": "Votre adresse e-mail n'est pas vérifiée.",
-    "Work": "Profession / activité"
+    "Work": "Profession / activité",
+    "Email address": "Adresse email",
+    "This email allows you to connect and to receive informations about Digital Tossapener.": "Votre adresse email vous permet de vous connecter au site et de recevoir des informations.",
+    "Lastname": "Nom",
+    "Firstname": "Prénom",
+    "Birthdate": "Date de naissance",
+    "Maidenname": "Nom de jeune fille"
 }

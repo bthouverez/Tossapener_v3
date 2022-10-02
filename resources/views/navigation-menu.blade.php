@@ -23,6 +23,11 @@
                         {{ __('My page') }}
                     </x-jet-nav-link>
                 </div>
+                <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
+                    <x-jet-nav-link href="/cousinades" :active="request()->is('cousinades')">
+                        {{ __('Cousinades') }}
+                    </x-jet-nav-link>
+                </div>
             </div>
 
             <div class="hidden sm:flex sm:items-center sm:ml-6">
@@ -152,7 +157,12 @@
         <div class="pt-2 pb-3 space-y-1">
             <x-jet-responsive-nav-link href="/members/{{$userid}}" :active="request()->is('members/'.$userid)">
                 {{ __('My page') }}
-                </x-jet-responsive-nav-link>
+            </x-jet-responsive-nav-link>
+        </div>
+        <div class="pt-2 pb-3 space-y-1">
+            <x-jet-responsive-nav-link href="/cousinades" :active="request()->is('cousinades')">
+                {{ __('Cousinades') }}
+            </x-jet-responsive-nav-link>
         </div>
 
 

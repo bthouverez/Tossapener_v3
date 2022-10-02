@@ -54,9 +54,10 @@
                                                     n'utilise pas de cookies.
                                                 </p>
                                                 <p class="mb-2">
-                                                    Le site n'est pas complet, il manque des liens de parentés, des liens de
-                                                    couples et probablement la plupart des derniers bambins arrivés dans la
-                                                    famille ! Aidez-moi à le complèter !
+                                                    Le site n'est pas complet ! Il est à jour par rapport aux tableaux affichés
+                                                    lors de la dernière cousinade d'octobre 2022 mais il manque des noms de famille,
+                                                    des dates de naissance, notamment chez les derniers bambins arrivés et les "pièces rapportées",
+                                                    et surtout beaucoup de photos ! Aidez-moi à le compléter !
                                                 </p>
                                                 <p class="mb-2">
                                                     Pour toute question, idée, critique, modification ou ajout de membre, vous

@@ -39,12 +39,12 @@ class BranchSeeder extends Seeder
 
         $b = new Branch();
         $b->label = 'paul-andré';
-        $b->color = 'DodgerBlue';
+        $b->color = 'Gold';
         $b->save();
 
         $b = new Branch();
         $b->label = 'henri';
-        $b->color = 'Gold';
+        $b->color = 'DodgerBlue';
         $b->save();
     }
 }

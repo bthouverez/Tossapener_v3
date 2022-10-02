@@ -55,7 +55,7 @@ class Member extends Model
 
 
     public function label() {
-        return ucwords($this->firstname, '(- ').' '.strtoupper(ucwords($this->lastname, '- '));
+        return ucwords($this->firstname, '- ').' '.strtoupper(ucwords($this->lastname, '- '));
     }
 
     /*
@@ -130,8 +130,7 @@ class Member extends Model
 
     public function partner()
     {
-        if($this->sex)
-            return $this->hasOneThrough(
+        $builder = $this->hasOneThrough(
                 Member::class,
                 Couple::class,
                 'woman_id',
@@ -139,14 +138,17 @@ class Member extends Model
                 'id',
                 'man_id'
             );
-        return $this->hasOneThrough(
-            Member::class,
-            Couple::class,
-            'man_id',
-            'id',
-            'id',
-            'woman_id'
-        );
+        if($builder->get()->first())
+            return $builder;
+        else
+            return $this->hasOneThrough(
+                Member::class,
+                Couple::class,
+                'man_id',
+                'id',
+                'id',
+                'woman_id'
+            );
     }
 
 

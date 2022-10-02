@@ -54,11 +54,6 @@ class CoupleSeeder extends Seeder
         $c->save();
 
         $c = new Couple();
-        $c->man_id = 61;
-        $c->woman_id = 72;
-        $c->save();
-
-        $c = new Couple();
         $c->man_id = 65;
         $c->woman_id = 62;
         $c->save();
@@ -156,6 +151,132 @@ class CoupleSeeder extends Seeder
         $c = new Couple();
         $c->man_id = 113;
         $c->woman_id = 128;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 117;
+        $c->woman_id = 139;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 140;
+        $c->woman_id = 121;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 112;
+        $c->woman_id = 115;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 123;
+        $c->woman_id = 142;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 144;
+        $c->woman_id = 124;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 116;
+        $c->woman_id = 131;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 136;
+        $c->woman_id = 87;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 64;
+        $c->woman_id = 154;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 13;
+        $c->woman_id = 14;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 15;
+        $c->woman_id = 16;
+        $c->save();
+
+        // TODO FIXIT
+        $c = new Couple();
+        $c->man_id = 20;
+        $c->woman_id = 156;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 21;
+        $c->woman_id = 22;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 24;
+        $c->woman_id = 157;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 27;
+        $c->woman_id = 28;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 33;
+        $c->woman_id = 161;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 37;
+        $c->woman_id = 162;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 45;
+        $c->woman_id = 164;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 25;
+        $c->woman_id = 26;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 96;
+        $c->woman_id = 165;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 166;
+        $c->woman_id = 101;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 102;
+        $c->woman_id = 168;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 103;
+        $c->woman_id = 169;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 170;
+        $c->woman_id = 104;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 107;
+        $c->woman_id = 171;
+        $c->save();
+
+        $c = new Couple();
+        $c->man_id = 108;
+        $c->woman_id = 172;
         $c->save();
 
     }

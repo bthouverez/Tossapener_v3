@@ -769,8 +769,23 @@ class ChildshipSeeder extends Seeder
         $c->save();
 
         $c = new Childship();
+        $c->parent_id = 114;
+        $c->child_id = 117;
+        $c->save();
+
+        $c = new Childship();
         $c->parent_id = 112;
         $c->child_id = 119;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 114;
+        $c->child_id = 119;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 114;
+        $c->child_id = 121;
         $c->save();
 
         $c = new Childship();
@@ -827,6 +842,218 @@ class ChildshipSeeder extends Seeder
         $c->parent_id = 56;
         $c->child_id = 138;
         $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 117;
+        $c->child_id = 118;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 139;
+        $c->child_id = 118;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 121;
+        $c->child_id = 141;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 140;
+        $c->child_id = 141;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 112;
+        $c->child_id = 122;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 115;
+        $c->child_id = 122;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 123;
+        $c->child_id = 143;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 142;
+        $c->child_id = 143;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 129;
+        $c->child_id = 125;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 145;
+        $c->child_id = 125;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 116;
+        $c->child_id = 126;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 146;
+        $c->child_id = 126;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 116;
+        $c->child_id = 127;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 146;
+        $c->child_id = 127;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 85;
+        $c->child_id = 150;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 86;
+        $c->child_id = 150;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 85;
+        $c->child_id = 151;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 86;
+        $c->child_id = 151;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 87;
+        $c->child_id = 152;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 136;
+        $c->child_id = 152;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 79;
+        $c->child_id = 147;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 78;
+        $c->child_id = 147;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 82;
+        $c->child_id = 148;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 83;
+        $c->child_id = 148;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 82;
+        $c->child_id = 149;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 83;
+        $c->child_id = 149;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 62;
+        $c->child_id = 153;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 65;
+        $c->child_id = 153;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 155;
+        $c->child_id = 15;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 155;
+        $c->child_id = 20;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 155;
+        $c->child_id = 21;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 155;
+        $c->child_id = 24;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 21;
+        $c->child_id = 158;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 22;
+        $c->child_id = 158;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 24;
+        $c->child_id = 159;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 157;
+        $c->child_id = 159;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 27;
+        $c->child_id = 160;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 28;
+        $c->child_id = 160;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 42;
+        $c->child_id = 163;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 43;
+        $c->child_id = 163;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 101;
+        $c->child_id = 167;
+        $c->save();
+
+        $c = new Childship();
+        $c->parent_id = 166;
+        $c->child_id = 167;
+        $c->save();
+
+
 
     }
 }

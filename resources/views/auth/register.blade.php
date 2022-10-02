@@ -4,6 +4,11 @@
             <x-jet-authentication-card-logo />
         </x-slot>
 
+        <div class="text-justify">
+            Vous ne pouvez créer de compte qu'avec l'adresse email enregistrée dans les précédentes versions du Tossapener.
+            Si vous ne vous souvenez plus de votre adresse, ou qu'elle n'est pas enregistrée, merci de m'envoyer un email:<br>
+        </div>
+        <div class="text-center text-blue-500 text-lg">tossapener@bthouverez.fr</div>
         <x-jet-validation-errors class="mb-4" />
 
         <form method="POST" action="{{ route('register') }}">

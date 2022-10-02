@@ -21,13 +21,13 @@
                 </div>
             @endif
             <div class="flex justify-center items-center flex-wrap">
-                <div class="border border-solid border-black rounded-2xl md:my-8 mx-4 lg:mx-10 md:w-max sm:w-full ">
-                    <div style="background-color: #C3C3C3" class="rounded-t-2xl">
+                <div class="{{-- border border-solid border-black  rounded-2xl --}} md:my-8 mx-4 lg:mx-10 md:w-max sm:w-full ">
+                    <div>
 {{--                        <img class="  max-w-md  sm:max-w-full"--}}
-                        <img class="md:max-w-xl sm:max-w-min rounded-t-2xl m-auto"
+                        <img class="md:max-w-xl sm:max-w-min rounded-xl m-auto"
                             src="{{ asset('storage/membres/'.$member->picture) }}" alt="Card image cap">
                     </div>
-                    <div style="border-top: 7px solid {{ $member->branch->color }};" class="p-4">
+                    <div style="border-top: 9px solid {{ $member->branch->color }};" class="border border-2 border-gray-500 p-4 mt-2 rounded-xl">
 
                         <h4 class="text-xl md:text-3xl font-bold text-center">
                              {{ ucwords($member->firstname, '- ') }} {{ ucwords($member->lastname, '-') }}
@@ -47,7 +47,7 @@
                                 @endif
                                 le {{ $member->date_naissance() }}
                                 @if(!$member->deceased)
-                                    ({{ $age }} ans)
+                                    ({{ $age }})
                                 @endif
                             @endif
                         </p>
@@ -62,7 +62,7 @@
 
                                 @if(isset($member->death_date))
                                     le {{ $member->date_deces() }}
-                                    à {{ $age_deces }} ans
+                                    à {{ $age_deces }}
                                 @endif
                             </p>
                         @else

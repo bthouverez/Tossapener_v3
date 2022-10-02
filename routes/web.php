@@ -37,6 +37,9 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+    Route::get('/cousinades', function () {
+        return view('cousinades');
+    })->name('cousinades');
     Route::resource('members', MembersController::class);
 });
 

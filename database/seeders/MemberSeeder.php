@@ -31,7 +31,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Retraité';
         $m->address = NULL;
-        $m->branch_id =  1;
+        $m->branch_id = 1;
         $m->save();
 
         $m = new Member();
@@ -47,7 +47,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  1;
+        $m->branch_id = 1;
         $m->save();
 
         $m = new Member();
@@ -63,7 +63,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -79,7 +79,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Retraitée';
         $m->address = 'EHPAD Louise Thérèse 10 Av. Edouard Payen 69130 Ecully';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -95,7 +95,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Médecin retraité';
         $m->address = '173 Quai Lamartine 71000 Macon';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -111,7 +111,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -127,7 +127,7 @@ class MemberSeeder extends Seeder
         $m->email = 'jfyguigard@aliceadsl.fr';
         $m->work = 'Ingénieur retraité';
         $m->address = 'L\'Orangerie; 4 rue du Prieuré 69130 Ecully';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -143,7 +143,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -159,7 +159,7 @@ class MemberSeeder extends Seeder
         $m->email = 'papassot@aliceadsl.fr';
         $m->work = 'Retraité';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -175,7 +175,7 @@ class MemberSeeder extends Seeder
         $m->email = 'papassot@aliceadsl.fr';
         $m->work = 'Retraitée';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -191,7 +191,7 @@ class MemberSeeder extends Seeder
         $m->email = 'passot.henri@gmail.com';
         $m->work = 'Retraité';
         $m->address = '28 cours Lafayette 69003 Lyon';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -207,7 +207,7 @@ class MemberSeeder extends Seeder
         $m->email = 'nicolepassot@aol.com';
         $m->work = 'Retraitée';
         $m->address = '28 cours Lafayette 69003 Lyon';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -223,7 +223,7 @@ class MemberSeeder extends Seeder
         $m->email = 'erick.atuyer@sfr.fr';
         $m->work = 'Retraité';
         $m->address = 'Pont-Audemer (27500)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -239,7 +239,7 @@ class MemberSeeder extends Seeder
         $m->email = 'veroniqueatuyer@yahoo.fr';
         $m->work = 'Retraité';
         $m->address = 'Pont-Audemer (27500)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -255,7 +255,7 @@ class MemberSeeder extends Seeder
         $m->email = 'carolinemartinier7@gmail.com';
         $m->work = 'Logisticienne (habitat;aménagement intérieur)';
         $m->address = 'Sevrier (74320)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -271,7 +271,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Entrepreneur/ Caris Automobiles';
         $m->address = 'Sevrier (74320)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -287,7 +287,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = 'Sevrier (74320)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -303,7 +303,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = 'Sevrier (74320)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -319,7 +319,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = 'Sevrier (74320)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -335,7 +335,7 @@ class MemberSeeder extends Seeder
         $m->email = 'sophieatuyer@gmail.com';
         $m->work = 'Directeur aux comptes client (marketing)';
         $m->address = 'Chicago USA';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -351,7 +351,7 @@ class MemberSeeder extends Seeder
         $m->email = 'thomasatuyer@hotmail.com';
         $m->work = 'Ebéniste / Passion du Bois';
         $m->address = 'Montréal CANADA';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -367,7 +367,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mhguihard@gmail.com';
         $m->work = 'Kinésithérapeute/Ostéopathe';
         $m->address = 'Montréal CANADA';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -383,7 +383,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = 'Montréal CANADA';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -399,7 +399,7 @@ class MemberSeeder extends Seeder
         $m->email = 'tonio_155@msn.com';
         $m->work = 'Restaurateur; Chef cuisinier';
         $m->address = 'Santiago du CHILI';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -415,7 +415,7 @@ class MemberSeeder extends Seeder
         $m->email = 'richard.atuyer@cegetel.net';
         $m->work = 'Retraité';
         $m->address = '63; chemin du Château - Cruzols Lentilly (69210)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -431,7 +431,7 @@ class MemberSeeder extends Seeder
         $m->email = 'sylvie.atuyer@laposte.net';
         $m->work = 'Bibliothécaire';
         $m->address = '63 Chemin du Château Cruzols 69210 Lentilly';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -447,7 +447,7 @@ class MemberSeeder extends Seeder
         $m->email = 'valentine3010@hotmail.fr';
         $m->work = 'Paysagiste';
         $m->address = '71; chemin de Mallicaut Frontenas (69620)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -463,7 +463,7 @@ class MemberSeeder extends Seeder
         $m->email = 'gachet.julien@yahoo.fr';
         $m->work = 'Paysagiste';
         $m->address = 'Frontenas (69620)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -479,7 +479,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Crèche';
         $m->address = 'Frontenas (69620)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -495,7 +495,7 @@ class MemberSeeder extends Seeder
         $m->email = 'simon.atuyer@hotmail.fr';
         $m->work = 'Étudiant';
         $m->address = 'Lentilly (69)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -511,7 +511,7 @@ class MemberSeeder extends Seeder
         $m->email = 'franck.atuyer@orange.fr';
         $m->work = 'Retraité';
         $m->address = 'Uzes (30700)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -527,7 +527,7 @@ class MemberSeeder extends Seeder
         $m->email = 'danielle.atuyer@orange.fr';
         $m->work = 'Retraitée';
         $m->address = 'Uzes (30700)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -543,7 +543,7 @@ class MemberSeeder extends Seeder
         $m->email = 'swann.atuyer@yahoo.fr';
         $m->work = 'Responsable développement commercial Elis';
         $m->address = 'Lyon (69005)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -559,7 +559,7 @@ class MemberSeeder extends Seeder
         $m->email = 'thatuyer@gmail.com';
         $m->work = 'Responsable Opérationnel de la performance Commerciale à Carrefour';
         $m->address = 'Marcy-l\'Étoile (69280)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -575,7 +575,7 @@ class MemberSeeder extends Seeder
         $m->email = 'laurencemoro@gmail.com';
         $m->work = 'Cadre commerciale objets pub';
         $m->address = 'Marcy-l\'Étoile (69280)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -591,7 +591,7 @@ class MemberSeeder extends Seeder
         $m->email = 'kevin.atuyer@gmail.com';
         $m->work = 'Conseiller venter Bouygues Telecom';
         $m->address = 'Francheville (69340)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -607,7 +607,7 @@ class MemberSeeder extends Seeder
         $m->email = 'aurelien-01@hotmail.fr';
         $m->work = 'Bureau étude construction métallique';
         $m->address = 'Le Bourget du Lac (73370)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -623,7 +623,7 @@ class MemberSeeder extends Seeder
         $m->email = 'matthieumaro@hotmail.fr';
         $m->work = 'Étudiant ESDES';
         $m->address = 'Marcy-l\'Étoile (69280)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -639,7 +639,7 @@ class MemberSeeder extends Seeder
         $m->email = 'thibaud.moro@gmail.com';
         $m->work = 'Étudiant';
         $m->address = 'Marcy-l\'Étoile (69280)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -655,7 +655,7 @@ class MemberSeeder extends Seeder
         $m->email = 'florence.jacquot@hotmail.com';
         $m->work = 'Responsable commerciale Groupe Vygon DM';
         $m->address = 'Caillan (83440)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -671,7 +671,7 @@ class MemberSeeder extends Seeder
         $m->email = 'cyril.jacquot@hotmail.fr';
         $m->work = 'Pharmacien';
         $m->address = 'Callian (83440)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -687,7 +687,7 @@ class MemberSeeder extends Seeder
         $m->email = 'robinj@hotmail.fr';
         $m->work = 'Ingénieur d\'Affaire';
         $m->address = '27 cours Henri Brunet; A32; 33300 Bordeaux';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -703,7 +703,7 @@ class MemberSeeder extends Seeder
         $m->email = 'eugeniefd@wanadoo.fr';
         $m->work = 'Orthophoniste';
         $m->address = 'Bordeaux (33)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -719,7 +719,7 @@ class MemberSeeder extends Seeder
         $m->email = 'maxencejt@hotmail.fr';
         $m->work = 'Étudiant ISV ';
         $m->address = 'Montpellier (34)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -735,7 +735,7 @@ class MemberSeeder extends Seeder
         $m->email = 'doriandu65@live.fr';
         $m->work = 'Responsable informatique EM Lyon';
         $m->address = 'Lyon (69005)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -751,14 +751,14 @@ class MemberSeeder extends Seeder
         $m->email = 'atuyer.herve@neuf.fr';
         $m->work = 'Responsable Grands Comptes';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
         $m->sex = 1;
         $m->lastname = 'atuyer';
         $m->maiden_name = 'lelièvre';
-        $m->firstname = 'claire-alixe';
+        $m->firstname = 'claire-alix';
         $m->birth_date = '1972-04-18';
         $m->deceased = 0;
         $m->death_date = NULL;
@@ -767,7 +767,7 @@ class MemberSeeder extends Seeder
         $m->email = 'calyatuyer@gmail.com';
         $m->work = 'Auto Entrepreneur';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -783,7 +783,7 @@ class MemberSeeder extends Seeder
         $m->email = 'fanny.atuyer@gmail.com';
         $m->work = 'Etudiante (secteur RH)';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -799,7 +799,7 @@ class MemberSeeder extends Seeder
         $m->email = 'atuyer.anthony@gmail.com';
         $m->work = 'Menuisier';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -815,7 +815,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mathieu.atu@gmail.com';
         $m->work = 'Alternance (Restauration)';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -831,7 +831,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Primaire';
         $m->address = 'Charnay (69380)';
-        $m->branch_id =  2;
+        $m->branch_id = 2;
         $m->save();
 
         $m = new Member();
@@ -847,7 +847,7 @@ class MemberSeeder extends Seeder
         $m->email = 'marion.dhers@gmail.com';
         $m->work = 'Infirmière au SAMU retraitée';
         $m->address = '11 rue Pasteur 69270 Fontaines sur Saône';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -863,7 +863,7 @@ class MemberSeeder extends Seeder
         $m->email = 'bruno.thouverez@gmail.com';
         $m->work = 'Anésthésiste';
         $m->address = 'Civrieux (01)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -879,7 +879,7 @@ class MemberSeeder extends Seeder
         $m->email = 'marine.thouverez@hotmail.fr';
         $m->work = 'Technicienne laboratoire SANOFI';
         $m->address = '1930; Chemin de Saint-André Limonest (69)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -895,7 +895,7 @@ class MemberSeeder extends Seeder
         $m->email = 'bastien.thouverez@gmail.com';
         $m->work = 'Enseignant en informatique';
         $m->address = '35; Chemin de l\'étang Dent 01390 Civrieux';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -911,7 +911,7 @@ class MemberSeeder extends Seeder
         $m->email = 'marion.beche@gmail.com';
         $m->work = 'Professeure des écoles';
         $m->address = '7; Cours Tolstoï 69100 Villeurbanne';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -927,7 +927,7 @@ class MemberSeeder extends Seeder
         $m->email = 'gregory.monterrat@hotmail.fr';
         $m->work = 'Team Leader UCB';
         $m->address = 'Le Mouret (Suisse)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -943,7 +943,7 @@ class MemberSeeder extends Seeder
         $m->email = 'dominique.bernard69@orange.fr';
         $m->work = 'Enseignante en informatique';
         $m->address = '298 chemin du sarroux 69620 Theizé';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -959,7 +959,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -975,7 +975,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -991,7 +991,7 @@ class MemberSeeder extends Seeder
         $m->email = 'clembe.enard@gmail.com';
         $m->work = 'Charpentier';
         $m->address = 'Theizé (69620)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1007,7 +1007,7 @@ class MemberSeeder extends Seeder
         $m->email = 'coline.69@live.fr';
         $m->work = 'Aide soignante';
         $m->address = 'Lucenay (69480)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1023,7 +1023,7 @@ class MemberSeeder extends Seeder
         $m->email = 's.annat@laposte.net';
         $m->work = 'Étudiante';
         $m->address = 'Theizé (69620)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1038,8 +1038,8 @@ class MemberSeeder extends Seeder
         $m->phone = NULL;
         $m->email = 'martin.annat@gmail.com';
         $m->work = 'Voyageur';
-        $m->address = 'Theizé (69620)';
-        $m->branch_id =  3;
+        $m->address = 'Saint-Maurice de Satonay';
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1055,7 +1055,7 @@ class MemberSeeder extends Seeder
         $m->email = 'yoandesplanches@laposte.net';
         $m->work = 'Chargé de formations';
         $m->address = 'Lucenay (69480)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1071,7 +1071,7 @@ class MemberSeeder extends Seeder
         $m->email = 'pascale.dhers@wanadoo.fr';
         $m->work = 'Projectionniste';
         $m->address = '2420 route départementale 75B 01480 Villeneuve';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1087,7 +1087,7 @@ class MemberSeeder extends Seeder
         $m->email = 'alain.jeanmougin@wanadoo.fr';
         $m->work = 'Agent d\'accueil cinéma';
         $m->address = '2420 Route D 75 b 01480 VILLENEUVE';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1103,7 +1103,7 @@ class MemberSeeder extends Seeder
         $m->email = 'c.mallaval@lilberation.fr';
         $m->work = 'Journaliste';
         $m->address = 'Paris (75011)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1119,7 +1119,7 @@ class MemberSeeder extends Seeder
         $m->email = 'g.dhers@gmail.com';
         $m->work = 'Journaliste';
         $m->address = '34 boulevard  Voltaire; escalier C 4e etage';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1135,7 +1135,7 @@ class MemberSeeder extends Seeder
         $m->email = 'lolalouise@hotmail.fr';
         $m->work = 'Étudiante';
         $m->address = 'Paris (75011)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1151,7 +1151,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Lycéen';
         $m->address = 'Paris (75011)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1167,7 +1167,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Estheticienne';
         $m->address = 'Theizé (69620)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1183,7 +1183,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = 'Lucenay (69480)';
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -1199,7 +1199,7 @@ class MemberSeeder extends Seeder
         $m->email = 'duperrierfamily@wanadoo.fr';
         $m->work = 'Consultante en affaires publiques';
         $m->address = 'Ecully (69130)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1215,7 +1215,7 @@ class MemberSeeder extends Seeder
         $m->email = 'pm.duperrier@gmail.com';
         $m->work = 'Consultant automobile';
         $m->address = 'Ecully (69130)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1231,7 +1231,7 @@ class MemberSeeder extends Seeder
         $m->email = 'antoine_hurstel@yahoo.com';
         $m->work = 'BNP PARIBAS';
         $m->address = 'Paris (75017)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1247,7 +1247,7 @@ class MemberSeeder extends Seeder
         $m->email = 'catherinehurstel@gmail.com';
         $m->work = 'Collaboratrice parlementaire';
         $m->address = 'Paris (75017)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1263,7 +1263,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Directeur général Alpha Light';
         $m->address = 'Lyon (69002)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1279,7 +1279,7 @@ class MemberSeeder extends Seeder
         $m->email = 'carolineduperrier@gmail.com';
         $m->work = 'Event manager';
         $m->address = 'Lyon (69002)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1295,7 +1295,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Crèche';
         $m->address = 'Lyon (69002)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1311,7 +1311,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Crèche';
         $m->address = 'Lyon (69002)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1327,7 +1327,7 @@ class MemberSeeder extends Seeder
         $m->email = 'bertille.debayser@gmail.com';
         $m->work = 'Avocat';
         $m->address = 'Paris (75017)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1343,7 +1343,7 @@ class MemberSeeder extends Seeder
         $m->email = 'jg.bayser@gmail.com';
         $m->work = 'Ingénieur';
         $m->address = 'Paris (75017)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1359,7 +1359,7 @@ class MemberSeeder extends Seeder
         $m->email = 'duperrierarthur@gmail.com';
         $m->work = 'Terminale LOG';
         $m->address = 'Ecully (69130)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1375,7 +1375,7 @@ class MemberSeeder extends Seeder
         $m->email = 'enguerrand.hurstel@gmail.com';
         $m->work = 'Consultant digital';
         $m->address = 'Paris (75018)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1391,7 +1391,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mariedeprunele@hotmail.com ';
         $m->work = 'Responsable commerciale Mylittle Box';
         $m->address = 'Paris (75018)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1407,7 +1407,7 @@ class MemberSeeder extends Seeder
         $m->email = 'morganehurstel@gmail.com';
         $m->work = 'Chargée de marketing & communication';
         $m->address = 'Paris (75009)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1423,7 +1423,7 @@ class MemberSeeder extends Seeder
         $m->email = 'isaurehurstel@hotmail.fr ';
         $m->work = 'Etudiante';
         $m->address = 'Paris (75017)';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -1439,7 +1439,7 @@ class MemberSeeder extends Seeder
         $m->email = 'passot.brigitte@gmail.com';
         $m->work = 'Infographiste';
         $m->address = 'Lus la Croix Haute (26620)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1455,7 +1455,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'ingenieur du son';
         $m->address = NULL;
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1471,7 +1471,7 @@ class MemberSeeder extends Seeder
         $m->email = 'paspass@hotmail.fr';
         $m->work = 'technicienne de laboratoire';
         $m->address = 'Villeurbanne (69100)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1487,7 +1487,7 @@ class MemberSeeder extends Seeder
         $m->email = 'pasbrun.passot@hotmail.fr';
         $m->work = 'bureau d\'etude';
         $m->address = 'Villeurbanne (69100)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1503,7 +1503,7 @@ class MemberSeeder extends Seeder
         $m->email = 'phpassot@cegetel.net';
         $m->work = 'responsable services generaux';
         $m->address = 'Lyon (69002)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1519,7 +1519,7 @@ class MemberSeeder extends Seeder
         $m->email = 'nicolas.passot@libertysurf.fr';
         $m->work = 'Graphiste';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1535,7 +1535,7 @@ class MemberSeeder extends Seeder
         $m->email = 'elodie.franchimont@medtronic.com';
         $m->work = 'Directeur affaires cliniques';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1551,7 +1551,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1567,7 +1567,7 @@ class MemberSeeder extends Seeder
         $m->email = 'anouck.guyot@gmail.com';
         $m->work = 'Institutrce';
         $m->address = 'Moirans (38430)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1583,7 +1583,7 @@ class MemberSeeder extends Seeder
         $m->email = 'fabienpesenti@hotmail.fr';
         $m->work = 'instituteur';
         $m->address = 'Moirans (38430)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1599,7 +1599,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Ecolier';
         $m->address = 'Moirans (38430)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1615,7 +1615,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Ecolier';
         $m->address = 'Moirans (38430)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1631,7 +1631,7 @@ class MemberSeeder extends Seeder
         $m->email = 'marie.guyot.p@gmail.com';
         $m->work = 'Étudiante (immobilier) ';
         $m->address = 'Gap (05000)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1647,7 +1647,7 @@ class MemberSeeder extends Seeder
         $m->email = 'florianpass@hotmail.fr';
         $m->work = 'Infirmier St Luc St Joseph';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1663,7 +1663,7 @@ class MemberSeeder extends Seeder
         $m->email = 'cocopasso@hotmail.fr';
         $m->work = 'Pompier de Paris';
         $m->address = 'Villeurbanne (69100)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1679,7 +1679,7 @@ class MemberSeeder extends Seeder
         $m->email = 'lulupass@hotmail.fr';
         $m->work = 'Étudiante infirmiere';
         $m->address = 'Villeurbanne (69100)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1695,7 +1695,7 @@ class MemberSeeder extends Seeder
         $m->email = 'ipvarillon@neuf.fr';
         $m->work = 'Enseignant';
         $m->address = 'Caluire (69300)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1711,7 +1711,7 @@ class MemberSeeder extends Seeder
         $m->email = 'ipvarillon@neuf.fr';
         $m->work = 'Kinésithérapeute';
         $m->address = 'Caluire (69300)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1727,7 +1727,7 @@ class MemberSeeder extends Seeder
         $m->email = 'gregoire.varillon@live.fr';
         $m->work = 'ingénieur';
         $m->address = 'Paris (75014)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1743,7 +1743,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mathieuvarillon@gmail.com';
         $m->work = 'ingénieur';
         $m->address = 'Paris ';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1759,7 +1759,7 @@ class MemberSeeder extends Seeder
         $m->email = 'benvp@hotmail.fr';
         $m->work = 'Étudiant';
         $m->address = 'Poitier (86000)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1775,7 +1775,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Ecoliere';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1791,7 +1791,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'Ecolier';
         $m->address = 'Lyon (69004)';
-        $m->branch_id =  5;
+        $m->branch_id = 5;
         $m->save();
 
         $m = new Member();
@@ -1807,7 +1807,7 @@ class MemberSeeder extends Seeder
         $m->email = 'gpassot@cap-consulting.fr';
         $m->work = 'Gérant CAP Consulting';
         $m->address = '28 rue Carrier Lyon (69008)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1823,7 +1823,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = 'courtier en assurances';
         $m->address = 'Chambery (73000)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1839,7 +1839,7 @@ class MemberSeeder extends Seeder
         $m->email = 'cpassot@cap-consulting.fr';
         $m->work = 'assistante chez CAP Consulting';
         $m->address = 'Francheville (69340)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1855,7 +1855,7 @@ class MemberSeeder extends Seeder
         $m->email = 'debarbouille.nathalie@neuf.fr';
         $m->work = 'DRH dans la FPT';
         $m->address = '28 rue Carrier Lyon (69008)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1866,12 +1866,12 @@ class MemberSeeder extends Seeder
         $m->birth_date = '1971-02-17';
         $m->deceased = 0;
         $m->death_date = NULL;
-        $m->picture = 'unset-m.jpg';
+        $m->picture = 'romain_passot.jpg';
         $m->phone = '0632552417';
         $m->email = 'passot.romain@neuf.fr';
         $m->work = 'Gérant d\'AGB assurances';
         $m->address = 'Francheville (69340)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1882,12 +1882,12 @@ class MemberSeeder extends Seeder
         $m->birth_date = '1985-01-29';
         $m->deceased = 0;
         $m->death_date = NULL;
-        $m->picture = 'unset-m.jpg';
+        $m->picture = 'matthieu_passot.jpg';
         $m->phone = '0681902563';
         $m->email = 'matthieu.passot@hotmail.fr';
         $m->work = 'Ingénieur commercial';
         $m->address = 'Montlignon (95680)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1903,7 +1903,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1919,7 +1919,7 @@ class MemberSeeder extends Seeder
         $m->email = 'justinepassot@gmail.com';
         $m->work = 'Chargée de comptes en assurances collectives';
         $m->address = 'Clamart (92140)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1935,7 +1935,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1951,7 +1951,7 @@ class MemberSeeder extends Seeder
         $m->email = 'c-passot@hotmail.fr';
         $m->work = 'Conseillère clientèle voyages';
         $m->address = 'Lyon (69009)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1967,7 +1967,7 @@ class MemberSeeder extends Seeder
         $m->email = 'emmamama@net-courrier.com';
         $m->work = 'Collégienne';
         $m->address = '28 rue Carrier Lyon (69008)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1983,7 +1983,7 @@ class MemberSeeder extends Seeder
         $m->email = 'passot.etienne@gmail.com';
         $m->work = 'Courtier';
         $m->address = 'Paris (75010)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -1994,17 +1994,17 @@ class MemberSeeder extends Seeder
         $m->birth_date = '1993-08-14';
         $m->deceased = 0;
         $m->death_date = NULL;
-        $m->picture = 'unset-f.jpg';
+        $m->picture = 'paloma_passot.jpg';
         $m->phone = '0629486597';
         $m->email = 'p-passot@hotmail.fr';
         $m->work = 'Comptable';
         $m->address = 'Chambéry';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
         $m->sex = 1;
-        $m->lastname = 'perret ';
+        $m->lastname = 'perret';
         $m->maiden_name = 'perret';
         $m->firstname = 'mathilde';
         $m->birth_date = '1997-10-04';
@@ -2015,7 +2015,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mathildeperret@aol.com';
         $m->work = 'Étudiante en soins infirmiers';
         $m->address = '9; rue de la Garde 69005 Lyon ';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2031,7 +2031,7 @@ class MemberSeeder extends Seeder
         $m->email = 'jeanne.passot@gmail.fr';
         $m->work = 'Etudiante';
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2047,7 +2047,7 @@ class MemberSeeder extends Seeder
         $m->email = 'marion.passot@gmail.fr';
         $m->work = 'Etudiante';
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2063,7 +2063,7 @@ class MemberSeeder extends Seeder
         $m->email = 'isabellepassot@gmail.com';
         $m->work = NULL;
         $m->address = 'Chambéry';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2079,7 +2079,7 @@ class MemberSeeder extends Seeder
         $m->email = 'nathalie.passot@bbox.fr';
         $m->work = 'Gérante d\'Assistance Manager';
         $m->address = '9; rue de la Garde 69005 Lyon ';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2095,7 +2095,7 @@ class MemberSeeder extends Seeder
         $m->email = 'mickaelmangeon@gmail.com';
         $m->work = 'Doctorant en sûreté nucléaire';
         $m->address = 'Montlignon (95680)';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2111,7 +2111,7 @@ class MemberSeeder extends Seeder
         $m->email = 'sogrenot@free.fr';
         $m->work = 'avocate ';
         $m->address = 'Francheville (69340';
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2127,7 +2127,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2143,7 +2143,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2159,7 +2159,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2175,7 +2175,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  6;
+        $m->branch_id = 6;
         $m->save();
 
         $m = new Member();
@@ -2191,7 +2191,7 @@ class MemberSeeder extends Seeder
         $m->email = 'arnaud.demiscault@gmail.com';
         $m->work = 'Conseil';
         $m->address = '12 rue de Clichy; 75009 Paris';
-        $m->branch_id =  4;
+        $m->branch_id = 4;
         $m->save();
 
         $m = new Member();
@@ -2207,7 +2207,7 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  3;
+        $m->branch_id = 3;
         $m->save();
 
         $m = new Member();
@@ -2223,7 +2223,359 @@ class MemberSeeder extends Seeder
         $m->email = NULL;
         $m->work = NULL;
         $m->address = NULL;
-        $m->branch_id =  3;
+        $m->branch_id = 3;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'alexandra';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'thibault';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'gary';
+        $m->birth_date = '2022-04-17';
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'elise';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'elise.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'passot';
+        $m->firstname = 'marius';
+        $m->birth_date = '2020-07-04';
+        $m->deceased = 0;
+        $m->picture = 'marius_passot.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'adrien';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'adrien.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'michel';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'catherine';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 6;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'boisseranc';
+        $m->firstname = 'léa';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'de-bayser';
+        $m->firstname = 'hector';
+        $m->birth_date = '2019-02-15';
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'de-bayser';
+        $m->firstname = 'pia';
+        $m->birth_date = '2020-10-15';
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'hurstel';
+        $m->firstname = 'axel';
+        $m->birth_date = '2020-07-18';
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'hurstel';
+        $m->firstname = 'paola';
+        $m->birth_date = '2021-10-15';
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'de miscault';
+        $m->firstname = 'andrea';
+        $m->birth_date = '2021-05-19';
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 4;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'desplanches';
+        $m->maiden_name = NULL;
+        $m->firstname = 'antoine';
+        $m->birth_date = '2021-05-28';
+        $m->deceased = 0;
+        $m->death_date = NULL;
+        $m->picture = 'unset-m.jpg';
+        $m->phone = NULL;
+        $m->email = NULL;
+        $m->work = NULL;
+        $m->address = 'Lucenay (69480)';
+        $m->branch_id = 3;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'dam';
+        $m->maiden_name = 'dam';
+        $m->firstname = 'julie';
+        $m->birth_date = '1987-09-16';
+        $m->deceased = 0;
+        $m->death_date = NULL;
+        $m->picture = 'unset-f.jpg';
+        $m->phone = NULL;
+        $m->email = NULL;
+        $m->work = 'Hôtesse de l\'air';
+        $m->address = 'Saint-Maurice de Satonay';
+        $m->branch_id = 3;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'ghislaine';
+        $m->birth_date = null;
+        $m->deceased = 1;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'chloé';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'mana';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'atuyer';
+        $m->firstname = 'capucine';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = 'atuyer';
+        $m->firstname = 'eva';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'gachet';
+        $m->firstname = 'maëlo';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'caroline';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'diana';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = 'jacquot';
+        $m->firstname = 'emile';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'floriane';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 2;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'edwige';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'cédric';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'lily';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'noémie';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'alice';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 0;
+        $m->lastname = '';
+        $m->firstname = 'pablo';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-m.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'pauline';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
+        $m->save();
+
+        $m = new Member();
+        $m->sex = 1;
+        $m->lastname = '';
+        $m->firstname = 'alice';
+        $m->birth_date = null;
+        $m->deceased = 0;
+        $m->picture = 'unset-f.jpg';
+        $m->branch_id = 5;
         $m->save();
 
 

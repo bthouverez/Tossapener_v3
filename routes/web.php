@@ -1,5 +1,6 @@
 <?php
 
+use App\Models\User;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MembersController;
 /*
@@ -23,6 +24,10 @@ Route::get('test', function() {
 });
 
 Route::get('/', function () {
+    if(env('APP_DEMO')) {
+        auth()->login(User::first());
+        return redirect('/dashboard');
+    }
     return view('welcome');
 })->name('welcome');
 
@@ -37,9 +42,11 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
-    Route::get('/cousinades', function () {
-        return view('cousinades');
-    })->name('cousinades');
+    if(!env('APP_DEMO')) {
+        Route::get('/cousinades', function () {
+            return view('cousinades');
+        })->name('cousinades');
+    }
     Route::resource('members', MembersController::class);
 });
 

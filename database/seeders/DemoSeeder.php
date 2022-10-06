@@ -215,7 +215,7 @@ class DemoSeeder extends Seeder
         $user = new User();
         $user->name = "Test";
         $user->email = "test@mail.fr";
-        $user->password = Hash::make('test');
+        $user->password = Hash::make(env('DB_PASSWORD'));
         $user->save();
 
         $b = new Branch();

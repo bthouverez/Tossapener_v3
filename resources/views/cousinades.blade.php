@@ -24,6 +24,9 @@
                                 <th scope="col" class="py-3 px-6">
                                     Coordonnées GPS
                                 </th>
+                                <th scope="col" class="py-3 px-6">
+                                    Photos
+                                </th>
                             </tr>
                             </thead>
                             <tbody>
@@ -37,6 +40,9 @@
                                 <td class="py-4 px-6">
                                     45.81857, 4.65804
                                 </td>
+                                <td>
+                                    <a href="storage/cousinades/2022.zip" class="text-blue-600 hover:text-blue-400">Télécharger les photos</a>
+                                </td>
                             </tr>
                             <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
                                 <td class="py-4 px-6">
@@ -47,6 +53,9 @@
                                 </td>
                                 <td class="py-4 px-6">
                                     46.19989, 4.91285
+                                </td>
+                                <td>
+                                    Aucune photo disponible
                                 </td>
                             </tr>
                             <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
@@ -59,6 +68,9 @@
                                 <td class="py-4 px-6">
                                     45.81857, 4.65804
                                 </td>
+                                <td>
+                                    <a href="storage/cousinades/2017.zip" class="text-blue-600 hover:text-blue-400">Télécharger les photos</a>
+                                </td>
                             </tr>
                             <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
                                 <td class="py-4 px-6">
@@ -69,6 +81,9 @@
                                 </td>
                                 <td class="py-4 px-6">
                                     45.91958, 4.88299
+                                </td>
+                                <td>
+                                    Aucune photo disponible
                                 </td>
                             </tr>
                             </tbody>

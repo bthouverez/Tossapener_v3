@@ -69,6 +69,44 @@
                                     </div>
                                 </div>
 
+                                <div class="p-6 sm:px-20 bg-white border-b border-gray-200">
+                                    <div class="flex flex-wrap justify-between">
+                                        <div class="mt-4 text-gray-500">
+                                            <div class="text-3xl text-black mb-2">Les anniversaires du mois</div>
+                                            @forelse(\App\Models\Member::whereMonth('birth_date', date('m'))
+                                                //->whereDay('birth_date', '>=', date('d'))
+                                                ->where('deceased', false)
+                                                ->orderByRaw('DAY(birth_date)')->get() as $member)
+                                                <p>{{ date_format(new DateTime($member->birth_date), 'd M') }} :
+                                                    <a class="text-blue-500 hover:text-blue-400" href="/members/{{ $member->id }}">
+                                                        {{ $member->label() }}
+                                                    </a>
+                                                </p>
+                                            @empty
+                                                <p>Aucun anniversaire pour ce mois-ci.</p>
+                                            @endforelse
+                                        </div>
+                                        <div class="mt-4 text-gray-500">
+                                            <div class="text-3xl text-black mb-2">Les anniversaires du mois prochain</div>
+                                            @forelse(\App\Models\Member::whereMonth('birth_date', intval(date('m'))+1)
+                                                ->where('deceased', false)
+                                                ->orderByRaw('DAY(birth_date)')->get() as $member)
+                                                <p>{{ date_format(new DateTime($member->birth_date), 'd M') }} :
+                                                    <a class="text-blue-500 hover:text-blue-400" href="/members/{{ $member->id }}">
+                                                        {{ $member->label() }}
+                                                    </a>
+                                                </p>
+                                            @empty
+                                                <p>Aucun anniversaire pour ce mois-ci.</p>
+                                            @endforelse
+
+                                        </div>
+                                    </div>
+                                    <p class="mt-4">N'oubliez plus aucun anniversaire en activant les notifications par mail ou sms depuis votre
+                                        <a href="/user/profile" class="text-blue-500 hover:text-blue-400">profil</a>.
+                                    </p>
+                                </div>
+
                                 <div class="bg-gray-200 bg-opacity-25 grid grid-cols-1 md:grid-cols-2">
                                     <div class="p-6">
                                         <div class="flex items-center">

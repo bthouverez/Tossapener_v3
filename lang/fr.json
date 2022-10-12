@@ -202,5 +202,7 @@
     "Lastname": "Nom",
     "Firstname": "Prénom",
     "Birthdate": "Date de naissance",
-    "Maidenname": "Nom de jeune fille"
+    "Maidenname": "Nom de jeune fille",
+    "Birthday notifications": "Notifications d'anniversaires",
+    "Do not forget birthdays anymore and receive notifications by mail or sms of the branches you choose.": "N'oubliez plus aucun anniversaire et recevez des notifications par mail ou sms pour les branches de votre choix."
 }

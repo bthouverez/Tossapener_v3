@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\BirthdayNotification;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -24,6 +25,23 @@ class DatabaseSeeder extends Seeder
             $user->email = "bastien.thouverez@gmail.com";
             $user->password = Hash::make(env('DB_PASSWORD'));
             $user->save();
+
+            $user = new User();
+            $user->name = "Yuli";
+            $user->email = "marion.beche@gmail.com";
+            $user->password = Hash::make(env('DB_PASSWORD'));
+            $user->save();
+
+            $notifs = new BirthdayNotification();
+            $notifs->user_id = 1;
+            $notifs->email = false;
+            $notifs->sms = true;
+            $notifs->atuyer = false;
+            $notifs->dhers = true;
+            $notifs->guigard = true;
+            $notifs->paulandre = false;
+            $notifs->henri = false;
+            $notifs->save();
 
             $this->call([
                 BranchSeeder::class,

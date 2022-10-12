@@ -65,6 +65,11 @@ class User extends Authenticatable implements FilamentUser
         return $this->hasOne(Member::class, 'email', 'email');
     }
 
+    public function birthday_notifications()
+    {
+        return $this->hasOne(BirthdayNotification::class);
+    }
+
     public function canAccessFilament(): bool
     {
         return $this->email == 'bastien.thouverez@gmail.com';

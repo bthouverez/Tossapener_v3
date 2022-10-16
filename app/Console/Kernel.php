@@ -2,6 +2,8 @@
 
 namespace App\Console;
 
+use App\Mail\BirthdayNotifications;
+use App\Models\BirthdayNotification;
 use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Foundation\Console\Kernel as ConsoleKernel;
 
@@ -15,10 +17,34 @@ class Kernel extends ConsoleKernel
      */
     protected function schedule(Schedule $schedule)
     {
-        // $schedule->command('inspire')->hourly();
+//        $schedule->call(function() {
+//            foreach (BirthdayNotification::all() as $notif) {
+//                if($notif->birthdays->count()) {
+//                    if($notif->email)
+//                        Mail::to($notif->user->email)->send(new BirthdayNotifications($notif));
+//                    if($notif->sms) {
+//                        // envoyer SMS
+//                    }
+//                }
+//            }
+//        })->daily();
         $schedule->call(function() {
+            foreach (BirthdayNotification::all() as $notif) {
+                if($notif->email)
+                    Mail::to($notif->user->email)->send(new BirthdayNotifications($notif));
+            }
+        })->everyTwoMinutes();
 
-        })->daily();
+        // "hack"
+        $this->scheduleRunsHourly($schedule);
+    }
+
+    // "hack"
+    protected function scheduleRunsHourly(Schedule $schedule)
+    {
+        foreach ($schedule->events() as $event) {
+            $event->expression = substr_replace($event->expression, '*', 0, 1);
+        }
     }
 
     /**

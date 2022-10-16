@@ -45,6 +45,14 @@ class Member extends Model
         return $res;
     }
 
+    public static function bornToday()
+    {
+        return Member::where('deceased', false)
+            ->whereMonth('birth_date', date('m'))
+            ->whereDay('birth_date', date('d'))
+            ->get();
+    }
+
     public function date_naissance($type="long") {
         return $this->writeDate($this->birth_date, $type);
     }

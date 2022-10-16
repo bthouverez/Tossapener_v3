@@ -50,24 +50,9 @@ Route::middleware([
     Route::resource('members', MembersController::class);
 });
 
-
-// Disable some JetStream routes
-//Route::get('/register', function() {
-//    return redirect('/login');
-//});
-//Route::post('/register', function() {
-//    return redirect('/login');
-//});
-
-
-
-//Route::get('/user/profile', function() {
-//    return redirect('/dashboard');
-//});
-//Route::post('/user/profile', function() {
-//    return redirect('/dashboard');
-//});
-//
-//Route::get('/profile', function() {
-//    return redirect('/dashboard');
-//});
+if(env('APP_ENV') == 'local') {
+    Route::get('/test', function () {
+        $notif = \App\Models\BirthdayNotification::first();
+        return new App\Mail\BirthdayNotifications($notif);
+    })->name('test');
+}

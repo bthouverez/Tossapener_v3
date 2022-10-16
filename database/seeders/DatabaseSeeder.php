@@ -34,8 +34,8 @@ class DatabaseSeeder extends Seeder
 
             $notifs = new BirthdayNotification();
             $notifs->user_id = 1;
-            $notifs->email = false;
-            $notifs->sms = true;
+            $notifs->email = true;
+            $notifs->sms = false;
             $notifs->atuyer = false;
             $notifs->dhers = true;
             $notifs->guigard = true;

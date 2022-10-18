@@ -73,7 +73,7 @@
                                     <div class="flex flex-wrap justify-between">
                                         <div class="mt-4 text-gray-500">
                                             <div class="text-3xl text-black mb-2">Les anniversaires du mois</div>
-                                            @php($members = env('db_connection') == 'sqlite' ?
+                                            @php($members = env('DB_CONNECTION') == 'sqlite' ?
                                                 App\Models\Member::whereMonth('birth_date', date('m'))
                                                 //->whereDay('birth_date', '>=', date('d'))
                                                 ->where('deceased', false)

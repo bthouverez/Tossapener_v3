@@ -95,7 +95,7 @@
                                         </div>
                                         <div class="mt-4 text-gray-500">
                                             <div class="text-3xl text-black mb-2">Les anniversaires du mois prochain</div>
-                                            @php($members = env('db_connection') == 'sqlite' ?
+                                            @php($members = env('DB_CONNECTION') == 'sqlite' ?
                                                 App\Models\Member::whereMonth('birth_date', intval(date('m'))+1)
                                                 ->where('deceased', false)
                                                 ->orderByRaw('strftime("%d", birth_date)')->get():

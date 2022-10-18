@@ -53,6 +53,27 @@ class Member extends Model
             ->get();
     }
 
+    public function age()
+    {
+        $decede = $this->death_date != null OR date_create($this->birth_date)->format('%Y') < 1940;
+        if(!$decede){
+            $age = date_diff(date_create($this->birth_date), date_create(date('Y-m-d')))->format('%y');
+            if ($age < 2)
+                $age = (12 * $age + date_diff(date_create($this->birth_date), date_create(date('Y-m-d')))->format('%m')) . ' mois';
+            else
+                $age .= ' ans';
+        }
+        return $age;
+    }
+
+    public function age_deces()
+    {
+        if(isset($m->death_date)) {
+            return date_diff(date_create($this->birth_date), date_create($this->death_date))->format('%y').' ans';
+        }
+        return null;
+    }
+
     public function date_naissance($type="long") {
         return $this->writeDate($this->birth_date, $type);
     }

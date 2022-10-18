@@ -47,7 +47,7 @@
                                 @endif
                                 le {{ $member->date_naissance() }}
                                 @if(!$member->deceased)
-                                    ({{ $age }})
+                                    ({{ $member->age() }})
                                 @endif
                             @endif
                         </p>
@@ -62,7 +62,7 @@
 
                                 @if(isset($member->death_date))
                                     le {{ $member->date_deces() }}
-                                    à {{ $age_deces }}
+                                    à {{ $member->age_deces() }}
                                 @endif
                             </p>
                         @else

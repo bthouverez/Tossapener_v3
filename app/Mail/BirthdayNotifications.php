@@ -15,6 +15,7 @@ class BirthdayNotifications extends Mailable
 
     public $birthdays;
     public $notif;
+    public $day;
     /**
      * Create a new message instance.
      *
@@ -24,6 +25,11 @@ class BirthdayNotifications extends Mailable
     {
         $this->notif = $n;
         $this->birthdays = $n->birthdays();
+
+        $imois = date('n');
+        $jour = date('j');
+        $MOIS = ['', 'janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+        $this->day = $jour . ' '.$MOIS[$imois];
     }
 
     /**

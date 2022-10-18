@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\BirthdayNotification;
+use App\Models\Member;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -43,12 +44,41 @@ class DatabaseSeeder extends Seeder
             $notifs->henri = false;
             $notifs->save();
 
+
             $this->call([
                 BranchSeeder::class,
                 MemberSeeder::class,
                 CoupleSeeder::class,
                 ChildshipSeeder::class,
             ]);
+
+
+            $m = new Member();
+            $m->firstname = 'Bob';
+            $m->lastname = 'Yski';
+            $m->sex = 0;
+            $m->deceased = false;
+            $m->birth_date = date('2019-m-d');
+            $m->branch_id = 3;
+            $m->save();
+
+            $m = new Member();
+            $m->firstname = 'Bob';
+            $m->lastname = 'Ysnow';
+            $m->sex = 0;
+            $m->deceased = false;
+            $m->birth_date = date('1995-m-d');
+            $m->branch_id = 4;
+            $m->save();
+
+            $m = new Member();
+            $m->firstname = 'Bob';
+            $m->lastname = 'Yluge';
+            $m->sex = 0;
+            $m->deceased = false;
+            $m->birth_date = date('2002-m-d');
+            $m->branch_id = 5;
+            $m->save();
 
         }
     }

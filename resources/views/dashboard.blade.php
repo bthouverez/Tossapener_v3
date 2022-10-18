@@ -73,10 +73,17 @@
                                     <div class="flex flex-wrap justify-between">
                                         <div class="mt-4 text-gray-500">
                                             <div class="text-3xl text-black mb-2">Les anniversaires du mois</div>
-                                            @forelse(\App\Models\Member::whereMonth('birth_date', date('m'))
+                                            @php($members = env('db_connection') == 'sqlite' ?
+                                                App\Models\Member::whereMonth('birth_date', date('m'))
                                                 //->whereDay('birth_date', '>=', date('d'))
                                                 ->where('deceased', false)
-                                                ->orderByRaw('DAY(birth_date)')->get() as $member)
+                                                ->orderByRaw('strftime("%d", birth_date)')->get() :
+                                                App\Models\Member::whereMonth('birth_date', date('m'))
+                                                //->whereDay('birth_date', '>=', date('d'))
+                                                ->where('deceased', false)
+                                                ->orderByRaw('DAY(birth_date)')->get())
+
+                                            @forelse($members as $member)
                                                 <p>{{ date_format(new DateTime($member->birth_date), 'd M') }} :
                                                     <a class="text-blue-500 hover:text-blue-400" href="/members/{{ $member->id }}">
                                                         {{ $member->label() }}
@@ -88,9 +95,15 @@
                                         </div>
                                         <div class="mt-4 text-gray-500">
                                             <div class="text-3xl text-black mb-2">Les anniversaires du mois prochain</div>
-                                            @forelse(\App\Models\Member::whereMonth('birth_date', intval(date('m'))+1)
+                                            @php($members = env('db_connection') == 'sqlite' ?
+                                                App\Models\Member::whereMonth('birth_date', intval(date('m'))+1)
                                                 ->where('deceased', false)
-                                                ->orderByRaw('DAY(birth_date)')->get() as $member)
+                                                ->orderByRaw('strftime("%d", birth_date)')->get():
+                                                App\Models\Member::whereMonth('birth_date', intval(date('m'))+1)
+                                                ->where('deceased', false)
+                                                ->orderByRaw('DAY(birth_date)')->get())
+
+                                            @forelse($members as $member)
                                                 <p>{{ date_format(new DateTime($member->birth_date), 'd M') }} :
                                                     <a class="text-blue-500 hover:text-blue-400" href="/members/{{ $member->id }}">
                                                         {{ $member->label() }}

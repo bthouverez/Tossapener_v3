@@ -20,13 +20,13 @@ class Kernel extends ConsoleKernel
     {
         $schedule->call(function() {
             foreach (BirthdayNotification::all() as $notif) {
-                //if($notif->birthdays->count()) {
+                if($notif->birthdays()->count()) {
                     if($notif->email)
                         Mail::to($notif->user->email)->send(new BirthdayNotifications($notif));
                     if($notif->sms) {
                         // envoyer SMS
                     }
-                //}
+                }
             }
         })->everyMinute();
     }

@@ -7,11 +7,15 @@
                 {{ $birthdays->count() }} membres de la famille fêtent leur anniversaire, n'oubliez pas de leur souhaiter!</p>
                 <ul>
                     @foreach($birthdays as $birthday)
-                        <li><strong>{{ $birthday->label() }}</strong> - {{ $birthday->age() }}</li>
+                        <li><strong><a href="https://tossapener.bthouverez.fr/members/{{$birthday->id}}">
+                                    {{ $birthday->label() }}
+                                </a></strong> - {{ $birthday->age() }}</li>
                     @endforeach
                 </ul>
             @else
-                c'est l'anniversaire de {{ $birthdays->first()->label() }} qui fête ses {{ $birthdays->first()->age() }}, n'oubliez pas de lui souhaiter !</p>
+        c'est l'anniversaire de <a href="https://tossapener.bthouverez.fr/members/{{$birthdays->first()?->id}}">
+            {{ $birthdays->first()?->label() }}
+        </a> qui fête ses {{ $birthdays->first()?->age() }}, n'oubliez pas de lui souhaiter !</p>
             @endif
 
     <h3><a href="https://tossapener.bthouverez.fr">Le Tossapener Digital</a></h3>

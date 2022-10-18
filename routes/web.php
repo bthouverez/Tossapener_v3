@@ -53,8 +53,11 @@ Route::middleware([
 if(env('APP_ENV') == 'local') {
     Route::get('/test', function () {
         $notif = \App\Models\BirthdayNotification::first();
-        Illuminate\Support\Facades\Mail::to($notif->user)
-            ->send(new App\Mail\BirthdayNotifications($notif));
+
+        if($notif->birthdays()->count()) {
+            Illuminate\Support\Facades\Mail::to($notif->user)
+                ->send(new App\Mail\BirthdayNotifications($notif));
+        }
         return new App\Mail\BirthdayNotifications($notif);
     })->name('test');
 }

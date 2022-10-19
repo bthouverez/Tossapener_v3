@@ -10,7 +10,7 @@ class BirthdayNotificationsForm extends Component
 {
     public $notifications;
     public $email;
-    public $sms;
+//    public $sms;
     public $atuyer;
     public $dhers;
     public $guigard;
@@ -21,7 +21,7 @@ class BirthdayNotificationsForm extends Component
     {
         $this->notifications = Auth::user()->birthday_notifications ?: new BirthdayNotification;
         $this->email = $this->notifications->email;
-        $this->sms = $this->notifications->sms;
+//        $this->sms = $this->notifications->sms;
         $this->atuyer = $this->notifications->atuyer;
         $this->dhers = $this->notifications->dhers;
         $this->guigard = $this->notifications->guigard;
@@ -33,7 +33,7 @@ class BirthdayNotificationsForm extends Component
     {
         $this->notifications->user_id = Auth::user()->id;
         $this->notifications->email = $this->email;
-        $this->notifications->sms = $this->sms;
+//        $this->notifications->sms = $this->sms;
         $this->notifications->atuyer = $this->atuyer;
         $this->notifications->dhers = $this->dhers;
         $this->notifications->guigard = $this->guigard;

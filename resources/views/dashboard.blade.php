@@ -115,7 +115,7 @@
 
                                         </div>
                                     </div>
-                                    <p class="mt-4">N'oubliez plus aucun anniversaire en activant les notifications par mail ou sms depuis votre
+                                    <p class="mt-4">N'oubliez plus aucun anniversaire en activant les notifications par mail depuis votre
                                         <a href="/user/profile" class="text-blue-500 hover:text-blue-400">profil</a>.
                                     </p>
                                 </div>

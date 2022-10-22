@@ -68,7 +68,7 @@ class Member extends Model
 
     public function age_deces()
     {
-        if(isset($m->death_date)) {
+        if(isset($this->death_date)) {
             return date_diff(date_create($this->birth_date), date_create($this->death_date))->format('%y').' ans';
         }
         return null;

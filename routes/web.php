@@ -14,6 +14,12 @@ use App\Http\Controllers\MembersController;
 |
 */
 
+
+if(env('app_env') == 'local') {
+    auth()->login(User::find(1));
+}
+
+
 Route::get('test', function() {
     $f = Faker\Factory::create();
     $n = [];

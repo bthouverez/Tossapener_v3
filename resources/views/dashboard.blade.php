@@ -148,7 +148,7 @@
                                             <div class="mt-2 text-sm text-gray-500">
                                                 <ul>
                                                     <li class="text-8xl">{{ \App\Models\Member::count() }}</li>
-                                                    @php($lastMember = \App\Models\Member::where('birth_date', '!=', 'null')->orderByDesc('birth_date')->first())
+                                                    @php($lastMember = \App\Models\Member::all()->sortByDesc('birth_date')->first())
                                                     <li>dont le dernier arrivé est <a href="/members/{{ $lastMember->id }}" class="font-bold">{{ $lastMember->label() }}</a>.</li>
                                                 </ul>
                                             </div>
